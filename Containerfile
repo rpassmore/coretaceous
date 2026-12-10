@@ -41,8 +41,8 @@ COPY build /build
 COPY custom /custom
 # Copy from OCI containers to distinct subdirectories to avoid conflicts
 # Note: Renovate can automatically update these :latest tags to SHA-256 digests for reproducibility
-COPY --from=ghcr.io/projectbluefin/common:latest@sha256:4d75fcc0b1d547226b00b015d2ea9bfcb70ccb21047f35d15e1fee1e96297a1b /system_files/shared /oci/common/shared
-COPY --from=ghcr.io/projectbluefin/common:latest@sha256:4d75fcc0b1d547226b00b015d2ea9bfcb70ccb21047f35d15e1fee1e96297a1b /system_files/bluefin/usr/share/ublue-os/just /oci/common/bluefin/usr/share/ublue-os/just
+COPY --from=ghcr.io/projectbluefin/common:latest@sha256:993ab5f133258331eb700243769f9ad09fbc42c0253bdfb620a25b37047f8d5d /system_files/shared /oci/common/shared
+COPY --from=ghcr.io/projectbluefin/common:latest@sha256:993ab5f133258331eb700243769f9ad09fbc42c0253bdfb620a25b37047f8d5d /system_files/bluefin/usr/share/ublue-os/just /oci/common/bluefin/usr/share/ublue-os/just
 
 COPY --from=ghcr.io/ublue-os/brew:latest@sha256:24e334c634da33caac0b4e740780477195a1ef23651810edd89e3da3a519cd75 /system_files /oci/brew
 
